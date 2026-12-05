@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+site/
+logs/
+*.log
+*.log.*
+sessions/*
+!sessions/.gitkeep
+__pycache__/
+*.py[cod]
